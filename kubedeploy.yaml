@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: loksai-eta-container:latest
-        image: kumarvangapally2/pipelineimagebuild
+        image: kumarvangapally2/pipelineimagebuild:latest
         ports:
         - containerPort: 8080
 ---
