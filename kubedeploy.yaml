@@ -15,8 +15,8 @@ spec:
         app: loksai-eta-app
     spec:
       containers:
-      - name: loksai-eta-container
-        image: loksaieta/plwebappimg:v2.0
+      - name: loksai-eta-container:latest
+        image: kumarvangapally2/pipelineimagebuild
         ports:
         - containerPort: 8080
 ---
@@ -34,4 +34,4 @@ spec:
   ports:
   - nodePort: 31028
     port: 8080
-    targetPort: 8080
+    targetPort: 80
